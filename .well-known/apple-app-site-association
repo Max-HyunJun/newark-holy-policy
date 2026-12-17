@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["6HW8Z3VL29.com.newark.holy"],
+        "appID": "6HW8Z3VL29.com.newark.holy",
+        "paths": ["/v", "/v/*"],
+        "components": [
+          { "/": "/v" },
+          { "/": "/v/*" }
+        ]
+      }
+    ]
+  }
+}
